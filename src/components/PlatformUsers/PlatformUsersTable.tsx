@@ -43,10 +43,10 @@ export const PlatformUsersTable: React.FC<PlatformUsersTableProps> = ({
   const mockUsers: User[] = [
     {
       id: 1,
-      firstName: 'Intelligent',
+      firstName: 'john',
       lastName: 'Broker',
-      username: 'admin@intelligentbroker.com',
-      email: 'admin@intelligentbroker.com',
+      username: 'admin@john.com',
+      email: 'admin@john.com',
       phoneNumber: '+1234567890',
       balance: 1250.50,
       createdAt: '2022-04-14T10:21:30.000Z',
